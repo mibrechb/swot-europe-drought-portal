@@ -2,9 +2,9 @@
   "schema_version": 6,
   "project": "Drought from Space: Europe 2026",
   "region": "europe",
-  "generated_at": "2026-10-20T20:54:43Z",
+  "generated_at": "2026-12-01T19:00:14Z",
   "target_year": 2026,
-  "default_window": "2026_Aug-Sep",
+  "default_window": "2026_Oct-Nov",
   "method": {
     "version": "0.2-draft",
     "product_version": "D",
@@ -26,42 +26,42 @@
     }
   },
   "counts": {
-    "features": 357583,
-    "period_rows": 1669867,
-    "publishable_rows": 1445429
+    "features": 361526,
+    "period_rows": 2385951,
+    "publishable_rows": 1877579
   },
   "artifacts": {
     "entities": {
       "path": "latest/entities.parquet",
-      "bytes": 6481494,
-      "sha256": "52dc7a00a379e9918a832187000c628577ef38877ce81caaa13f0fbf724e47ba"
+      "bytes": 6528324,
+      "sha256": "81b907d36be58d9010ce361cf52bf4de9fe4956276d82d10ba6b3608d2f49bca"
     },
     "period_metrics": {
       "path": "latest/period_metrics.parquet",
-      "bytes": 31032900,
-      "sha256": "e448196e15f930ccdb189ff4136ad4985283755b42bd1ac5472c31efe9d634dd"
+      "bytes": 46500713,
+      "sha256": "39472aae30ca4d1d9f38f6d57fe09af4cceb4731b8ecf22890b128de342722d5"
     },
     "geometry_pmtiles": {
       "path": "latest/geometry/index.json",
       "bytes": 181,
-      "sha256": "ee63031d3c603060e9069f71574862473a488051b2fc9b8fdf8e6ffae639d39f",
+      "sha256": "3ac1241522aa5a1eeff251490490497dcfb195fc1f26b4ad2bf28f90fa7ab64e",
       "format": "chunked_pmtiles_v1",
       "virtual_path": "latest/geometry.pmtiles"
     },
     "feature_index": {
       "path": "latest/features/index.json",
-      "bytes": 3041,
-      "sha256": "efc94d26d3ac243485e52f9c0a75047736d6ff83d6b95bab36a5c67e96d440ed"
+      "bytes": 3044,
+      "sha256": "94366b8fdff71c42daba6f0b7fe6d0ade88d497eceb4eff5157e24e64cb8dd09"
     },
     "timeseries_index": {
       "path": "latest/timeseries/index.json",
-      "bytes": 3431,
-      "sha256": "f85a19f236f1a81d4f28d5bd53f4eab69cbef0f7f91ac431d931c0dba4c6fc3a"
+      "bytes": 3556,
+      "sha256": "3b182cafc7a0b9a4ad9f8fa72683f01867c743207f2a525e8583eef6f81e14f6"
     },
     "field_index": {
       "path": "latest/fields/index.json",
-      "bytes": 2877,
-      "sha256": "3f2545f634177184a919802b7ea16cd45a9f3ac1dbd770939813ef5d2da29599"
+      "bytes": 3380,
+      "sha256": "53a58b388a1440af063cbf15965c93bddc98b7eb9fae2ad23e2b97d2510f69f1"
     }
   },
   "windows": [
@@ -141,48 +141,72 @@
       "id": "2026_Aug-Sep",
       "period_start": "2026-08-01T00:00:00Z",
       "period_end": "2026-10-01T00:00:00Z",
-      "feature_count": 336906,
-      "publishable_count": 299927,
+      "feature_count": 339444,
+      "publishable_count": 305618,
       "support_counts": {
         "lake": {
-          "insufficient": 36538,
-          "limited": 38223,
-          "standard": 248049
+          "insufficient": 33466,
+          "limited": 31437,
+          "standard": 260412
         },
         "reach": {
-          "insufficient": 441,
-          "limited": 719,
-          "standard": 12936
+          "insufficient": 360,
+          "limited": 435,
+          "standard": 13334
         }
       },
       "web": {
         "path": "latest/windows/2026_Aug-Sep/index.json",
         "bytes": 3261,
-        "sha256": "75e55dbb3e290953997ae20b20c0c40218dcae07b25b88f71e29634f33e7d189"
+        "sha256": "816bee1b8560b7da603663890f9a44d841eb6db8f6250889e9427b405001fb2d"
       }
     },
     {
       "id": "2026_Sep-Oct",
       "period_start": "2026-09-01T00:00:00Z",
       "period_end": "2026-11-01T00:00:00Z",
-      "feature_count": 288734,
-      "publishable_count": 190409,
+      "feature_count": 340200,
+      "publishable_count": 306658,
       "support_counts": {
         "lake": {
-          "insufficient": 96329,
-          "limited": 85136,
-          "standard": 93553
+          "insufficient": 33204,
+          "limited": 31334,
+          "standard": 261533
         },
         "reach": {
-          "insufficient": 1996,
-          "limited": 3890,
-          "standard": 7830
+          "insufficient": 338,
+          "limited": 515,
+          "standard": 13276
         }
       },
       "web": {
         "path": "latest/windows/2026_Sep-Oct/index.json",
-        "bytes": 3244,
-        "sha256": "63b8da61b30aa98101044496704274579b2b7a2fce1b7ee2d4e210736176eb6e"
+        "bytes": 3263,
+        "sha256": "4c6e302418b5020d0c21a9942fa266d6702bf245e3f79da6e1a88a72333cac07"
+      }
+    },
+    {
+      "id": "2026_Oct-Nov",
+      "period_start": "2026-10-01T00:00:00Z",
+      "period_end": "2026-12-01T00:00:00Z",
+      "feature_count": 344995,
+      "publishable_count": 310210,
+      "support_counts": {
+        "lake": {
+          "insufficient": 34414,
+          "limited": 31924,
+          "standard": 264498
+        },
+        "reach": {
+          "insufficient": 371,
+          "limited": 646,
+          "standard": 13142
+        }
+      },
+      "web": {
+        "path": "latest/windows/2026_Oct-Nov/index.json",
+        "bytes": 3263,
+        "sha256": "161c5bf89e1de7aaf102da914bfed22ec40f148b506cef5ecbb3e6e2e407d7e2"
       }
     }
   ],
@@ -194,7 +218,8 @@
       "2026_Jun-Jul": "latest/basins/windows/2026_Jun-Jul.json",
       "2026_Jul-Aug": "latest/basins/windows/2026_Jul-Aug.json",
       "2026_Aug-Sep": "latest/basins/windows/2026_Aug-Sep.json",
-      "2026_Sep-Oct": "latest/basins/windows/2026_Sep-Oct.json"
+      "2026_Sep-Oct": "latest/basins/windows/2026_Sep-Oct.json",
+      "2026_Oct-Nov": "latest/basins/windows/2026_Oct-Nov.json"
     },
     "timeseries_index": "latest/basins/timeseries/index.json",
     "feature_assignments": 390553,

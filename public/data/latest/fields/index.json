@@ -72,7 +72,7 @@
       "feature_filter": "lake",
       "metric_mode": "relative",
       "domain": 2.5,
-      "source_count": 286272,
+      "source_count": 291849,
       "tile_path_template": "latest/fields/2026_Aug-Sep/relative/lake/{z}/{x}/{y}.png"
     },
     {
@@ -80,7 +80,7 @@
       "feature_filter": "reach",
       "metric_mode": "relative",
       "domain": 2.5,
-      "source_count": 13655,
+      "source_count": 13769,
       "tile_path_template": "latest/fields/2026_Aug-Sep/relative/reach/{z}/{x}/{y}.png"
     },
     {
@@ -88,7 +88,7 @@
       "feature_filter": "lake",
       "metric_mode": "relative",
       "domain": 2.5,
-      "source_count": 178689,
+      "source_count": 292867,
       "tile_path_template": "latest/fields/2026_Sep-Oct/relative/lake/{z}/{x}/{y}.png"
     },
     {
@@ -96,8 +96,24 @@
       "feature_filter": "reach",
       "metric_mode": "relative",
       "domain": 2.5,
-      "source_count": 11720,
+      "source_count": 13791,
       "tile_path_template": "latest/fields/2026_Sep-Oct/relative/reach/{z}/{x}/{y}.png"
+    },
+    {
+      "window_id": "2026_Oct-Nov",
+      "feature_filter": "lake",
+      "metric_mode": "relative",
+      "domain": 2.5,
+      "source_count": 296422,
+      "tile_path_template": "latest/fields/2026_Oct-Nov/relative/lake/{z}/{x}/{y}.png"
+    },
+    {
+      "window_id": "2026_Oct-Nov",
+      "feature_filter": "reach",
+      "metric_mode": "relative",
+      "domain": 2.5,
+      "source_count": 13788,
+      "tile_path_template": "latest/fields/2026_Oct-Nov/relative/reach/{z}/{x}/{y}.png"
     }
   ]
 }
